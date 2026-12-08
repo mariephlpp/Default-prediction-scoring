@@ -1261,7 +1261,7 @@ set scoring.table_train;
 	if age3 ="1. sup 83" then weight_age3 = 0.0911739745 ; 
 	else weight_age3 = 0 ;
 	
-	if anc_cli_bqe2 = "1. sup 83" then weight_anc_cli_bqe2 = 0.0420898486; 
+	if anc_cli_bqe2 = "2. sup 22" then weight_anc_cli_bqe2 = 0.0420898486; 
 	else weight_anc_cli_bqe2 = 0 ;
 	
 	if mtn_cptecourant2 = "2. sup -0.09" then weight_mtn_cptecourant2 = 0.2468173218; 
@@ -1297,7 +1297,7 @@ set scoring.table_test;
 	if age3 ="1. sup 83" then weight_age3 = 0.0911739745 ; 
 	else weight_age3 = 0 ;
 	
-	if anc_cli_bqe2 = "1. sup 83" then weight_anc_cli_bqe2 = 0.0420898486; 
+	if anc_cli_bqe2 = "2. sup 22" then weight_anc_cli_bqe2 = 0.0420898486; 
 	else weight_anc_cli_bqe2 = 0 ;
 	
 	if mtn_cptecourant2 = "2. sup -0.09" then weight_mtn_cptecourant2 = 0.2468173218; 
@@ -1333,7 +1333,7 @@ set scoring.tablegroup;
 	if age3 ="1. sup 83" then weight_age3 = 0.0911739745 ; 
 	else weight_age3 = 0 ;
 	
-	if anc_cli_bqe2 = "1. sup 83" then weight_anc_cli_bqe2 = 0.0420898486; 
+	if anc_cli_bqe2 = "2. sup 22" then weight_anc_cli_bqe2 = 0.0420898486; 
 	else weight_anc_cli_bqe2 = 0 ;
 	
 	if mtn_cptecourant2 = "2. sup -0.09" then weight_mtn_cptecourant2 = 0.2468173218; 
